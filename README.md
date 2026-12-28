@@ -12,6 +12,27 @@ My Final Year Project. A stealth survival game about a small repair robot locked
 
 ![Warden picking up Lumen](https://raw.githubusercontent.com/mr-ahmiee/FYP/main/docs/images/warden-catches-lumen.gif)
 
+### [Boom Boom table ordering](https://boomboom-wah.web.app)
+
+A table ordering website I'm building for Boom Boom Flame & Spicy, a restaurant. Each table gets a card. A customer taps it with their phone or scans the QR code, and the menu opens. There is no app to install.
+
+**What customers can do**
+
+- Browse the menu with photos and prices, and order from the table
+- See when the order is received, being cooked and served, with a rough timer
+- Call the waiter, or ask for the bill, water or tissues with one tap
+- Split the bill between friends
+
+**What the restaurant gets**
+
+- A live counter screen with an alert when a table needs something
+- A waiter check on a table's first order, before it reaches the kitchen
+- Sold-out items switched off in one tap
+- Printed bills, plus daily, weekly and monthly sales reports that open in Excel
+- Separate logins, so only the admin can change prices
+
+[See it live](https://boomboom-wah.web.app). You can look through the menu there. Ordering needs a table card.
+
 ### [ChainPass](https://github.com/mr-ahmiee/chainpass-Web3-project)
 
 Event tickets as NFTs, with resale price limits and a QR code at the door. A two-person Web3 course project, built on top of an open-source ticketing project. I did the smart contracts, testing and deployment. [See it live](https://chainpass-tickets.vercel.app).
@@ -26,5 +47,5 @@ Lab work from my Agentic AI course, in Python. It includes a branching quest in 
 | --- | --- |
 | **3D and 2D** | Blender, Photoshop |
 | **Games** | Unity, C# |
-| **Web and Web3** | JavaScript, React, Node.js, Solidity |
+| **Web and Web3** | JavaScript, React, Node.js, Firebase, Solidity |
 | **AI agents** | Python, LangGraph |
