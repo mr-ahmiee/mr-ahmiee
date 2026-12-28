@@ -47,9 +47,9 @@ Event tickets that live on the blockchain. Every ticket is an NFT on Polygon, so
 4. Tickets can be resold, but only within the price limits the organizer set.
 5. At the door, the owner's wallet signs a QR code. It works once and expires after three minutes, so a screenshot is useless.
 
-Tickets are paid for in ChainPass Credit, our own token. It is free to claim and has no cash value. Only the small network fees are real money.
+Tickets are paid for in ChainPass Credit, its own token. It is free to claim and has no cash value. Only the small network fees are real money.
 
-This was a two-person Web3 course project, built on top of an open-source ticketing project. I did the smart contracts, testing and deployment. [See it live](https://chainpass-tickets.vercel.app).
+This was my Web3 course project, built on top of an open-source ticketing project. I did the smart contracts, the website, testing and deployment. [See it live](https://chainpass-tickets.vercel.app).
 
 ### [Agentic AI tasks](https://github.com/mr-ahmiee/Agentic-AI-tasks)
 
