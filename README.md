@@ -59,7 +59,9 @@ Lab work from my Agentic AI course, in Python. It includes a branching quest in 
 
 | | |
 | --- | --- |
-| **3D and 2D** | Blender, Photoshop |
-| **Games** | Unity, C# |
-| **Web and Web3** | JavaScript, React, Node.js, Firebase, Solidity |
+| **3D and VFX** | Blender, Houdini |
+| **2D, motion and video** | Photoshop, After Effects, video editing |
+| **Games** | Unity, Unreal Engine, C# |
+| **Mobile apps** | Flutter, Android Studio |
+| **Websites and Web3** | JavaScript, React, Node.js, Firebase, Solidity |
 | **AI agents** | Python, LangGraph |
